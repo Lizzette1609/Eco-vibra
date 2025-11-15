@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoVibra | Tecnología Sostenible</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración para usar la fuente Inter y un esquema de color personalizado -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#059669', // Verde Esmeralda para el color principal
+                        'secondary': '#10b981', // Verde secundario
+                        'accent': '#34d399', // Acento claro
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Estilos personalizados para la estética del sitio -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        .card-shadow {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+    <!-- CABECERA y NAVEGACIÓN -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="#" class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-extrabold text-primary tracking-tight">EcoVibra</span>
+                </a>
+                
+                <!-- Menú de Navegación (Desktop) -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-gray-600 hover:text-primary transition duration-150 ease-in-out font-medium">Inicio</a>
+                    <a href="#productos" class="text-gray-600 hover:text-primary transition duration-150 ease-in-out font-medium">Productos</a>
+                    <a href="#testimonios" class="text-gray-600 hover:text-primary transition duration-150 ease-in-out font-medium">Testimonios</a>
+                    <a href="#contacto" class="text-gray-600 hover:text-primary transition duration-150 ease-in-out font-medium">Contacto</a>
+                </nav>
+
+                <!-- Botón de Menú Móvil (Icono SVG) -->
+                <button id="menu-button" type="button" class="md:hidden p-2 rounded-md text-gray-600 hover:text-primary hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary" aria-expanded="false">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden absolute w-full bg-white shadow-xl">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#inicio" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-primary hover:text-white transition duration-150">Inicio</a>
+                <a href="#productos" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-primary hover:text-white transition duration-150">Productos</a>
+                <a href="#testimonios" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-primary hover:text-white transition duration-150">Testimonios</a>
+                <a href="#contacto" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-primary hover:text-white transition duration-150">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECCIÓN PRINCIPAL (HERO) -->
+        <section id="inicio" class="relative overflow-hidden bg-white pt-16 pb-24 sm:pt-24 lg:pt-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+                    <!-- Contenido de Texto -->
+                    <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left">
+                        <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold bg-accent/20 text-primary mb-4">
+                            ¡Novedad 2025!
+                        </span>
+                        <h1 class="mt-1 text-4xl tracking-tight font-extrabold text-gray-900 sm:text-5xl md:text-6xl">
+                            Tecnología <span class="text-primary">Sostenible</span>, Vida Mejor.
+                        </h1>
+                        <p class="mt-3 text-base text-gray-500 sm:mt-5 sm:text-xl lg:text-lg xl:text-xl">
+                            Descubre nuestra nueva línea de gadgets ecológicos diseñados para reducir tu impacto ambiental sin sacrificar el rendimiento.
+                        </p>
+                        <!-- Botones de CTA -->
+                        <div class="mt-8 sm:max-w-lg sm:mx-auto sm:text-center lg:text-left lg:mx-0">
+                            <a href="#productos" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-xl text-white bg-primary hover:bg-secondary transition duration-300 transform hover:scale-[1.02] card-shadow">
+                                Explorar Productos
+                            </a>
+                            <a href="#contacto" class="w-full sm:w-auto mt-4 sm:mt-0 sm:ml-4 inline-flex items-center justify-center px-8 py-3 border border-gray-300 text-base font-medium rounded-xl text-gray-700 bg-white hover:bg-gray-100 transition duration-300 transform hover:scale-[1.02]">
+                                Contactar Ventas
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Imagen de Producto Placeholder -->
+                    <div class="mt-12 lg:mt-0 lg:col-span-6">
+                        <div class="rounded-3xl overflow-hidden card-shadow bg-gray-100 p-8">
+                            <!-- Placeholder de Imagen de producto moderno y sostenible -->
+                            <div class="flex items-center justify-center w-full h-80 bg-gray-200 rounded-2xl border-4 border-primary/50 border-dashed">
+                                <span class="text-xl text-gray-500 font-semibold">
+                                    [Imagen de un set de gadgets EcoVibra]
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE PRODUCTOS DESTACADOS -->
+        <section id="productos" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-base font-semibold text-primary tracking-wide uppercase">Catálogo</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        Nuestros Productos Destacados
+                    </p>
+                    <p class="mt-4 text-xl text-gray-500 max-w-2xl mx-auto">
+                        Diseño, rendimiento y responsabilidad ambiental en cada artículo.
+                    </p>
+                </div>
+
+                <!-- Tarjetas de Productos (Grid Responsivo) -->
+                <div class="grid grid-cols-1 gap-y-12 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-16 lg:grid-cols-3">
+                    
+                    <!-- Producto 1: Auriculares de Bambú -->
+                    <div class="bg-white rounded-3xl overflow-hidden card-shadow hover:shadow-2xl transition duration-300">
+                        <div class="p-6">
+                            <div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-xl bg-gray-100 mb-6">
+                                <div class="flex items-center justify-center w-full h-48">
+                                    <span class="text-lg text-gray-400">[Auriculares de Bambú]</span>
+                                </div>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">Auriculares de Bambú V2</h3>
+                            <p class="mt-2 text-gray-500 text-sm">Sonido cristalino con materiales 100% renovables. Ligeros y ergonómicos.</p>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-primary">$129.99</span>
+                                <button onclick="addToCart('Auriculares de Bambú')" class="flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-xl text-white bg-secondary hover:bg-primary transition duration-150">
+                                    Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 2: Cargador Solar Portátil -->
+                    <div class="bg-white rounded-3xl overflow-hidden card-shadow hover:shadow-2xl transition duration-300">
+                        <div class="p-6">
+                            <div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-xl bg-gray-100 mb-6">
+                                <div class="flex items-center justify-center w-full h-48">
+                                    <span class="text-lg text-gray-400">[Cargador Solar]</span>
+                                </div>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">Cargador Solar Portátil</h3>
+                            <p class="mt-2 text-gray-500 text-sm">Energía ilimitada donde quiera que vayas, fabricado con plástico reciclado.</p>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-primary">$79.50</span>
+                                <button onclick="addToCart('Cargador Solar Portátil')" class="flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-xl text-white bg-secondary hover:bg-primary transition duration-150">
+                                    Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 3: Teclado de Madera Reciclada -->
+                    <div class="bg-white rounded-3xl overflow-hidden card-shadow hover:shadow-2xl transition duration-300">
+                        <div class="p-6">
+                            <div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-xl bg-gray-100 mb-6">
+                                <div class="flex items-center justify-center w-full h-48">
+                                    <span class="text-lg text-gray-400">[Teclado Ergonómico]</span>
+                                </div>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">Teclado de Madera Reciclada</h3>
+                            <p class="mt-2 text-gray-500 text-sm">Elegancia natural y una experiencia de escritura táctil única. Conexión Bluetooth.</p>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-primary">$99.00</span>
+                                <button onclick="addToCart('Teclado de Madera Reciclada')" class="flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-xl text-white bg-secondary hover:bg-primary transition duration-150">
+                                    Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE TESTIMONIOS -->
+        <section id="testimonios" class="py-24 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-base font-semibold text-primary tracking-wide uppercase">Opiniones</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        Lo Que Dicen Nuestros Clientes
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testimonio 1 -->
+                    <div class="bg-white p-8 rounded-3xl card-shadow border-t-4 border-primary">
+                        <p class="text-lg italic text-gray-700">"El Cargador Solar es increíble. Vivo de viaje y es mi mejor aliado para mantenerme conectado de forma sostenible. ¡Muy recomendable!"</p>
+                        <div class="mt-4 flex items-center">
+                            <div class="flex-shrink-0">
+                                <span class="inline-block h-10 w-10 rounded-full bg-primary/20 text-primary flex items-center justify-center font-bold">M.G.</span>
+                            </div>
+                            <div class="ml-3">
+                                <div class="text-base font-medium text-gray-900">Marta Gómez</div>
+                                <div class="text-sm font-medium text-primary">Cliente Satisfecha</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 2 -->
+                    <div class="bg-white p-8 rounded-3xl card-shadow border-t-4 border-primary">
+                        <p class="text-lg italic text-gray-700">"Nunca pensé que un teclado de madera sería tan cómodo. Además, la calidad de los Auriculares de Bambú supera a los de marcas premium."</p>
+                        <div class="mt-4 flex items-center">
+                            <div class="flex-shrink-0">
+                                <span class="inline-block h-10 w-10 rounded-full bg-primary/20 text-primary flex items-center justify-center font-bold">A.R.</span>
+                            </div>
+                            <div class="ml-3">
+                                <div class="text-base font-medium text-gray-900">Alejandro Ruiz</div>
+                                <div class="text-sm font-medium text-primary">Diseñador Gráfico</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonio 3 -->
+                    <div class="bg-white p-8 rounded-3xl card-shadow border-t-4 border-primary">
+                        <p class="text-lg italic text-gray-700">"Una marca que realmente se preocupa por el planeta. La entrega fue rápida y el empaque es completamente libre de plástico. ¡Un 10!"</p>
+                        <div class="mt-4 flex items-center">
+                            <div class="flex-shrink-0">
+                                <span class="inline-block h-10 w-10 rounded-full bg-primary/20 text-primary flex items-center justify-center font-bold">P.L.</span>
+                            </div>
+                            <div class="ml-3">
+                                <div class="text-base font-medium text-gray-900">Paula López</div>
+                                <div class="text-sm font-medium text-primary">Activista Ambiental</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE CONTACTO/CTA FINAL -->
+        <section id="contacto" class="py-24 bg-primary">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+                    ¿Listo para una vida más verde?
+                </h2>
+                <p class="mt-4 text-xl text-primary/80 text-white">
+                    Únete a la comunidad EcoVibra y recibe ofertas exclusivas.
+                </p>
+                <div class="mt-8 max-w-md mx-auto sm:flex sm:justify-center">
+                    <form onsubmit="handleSubscription(event)">
+                        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                            <input id="email-input" type="email" required placeholder="Ingresa tu correo electrónico" class="w-full px-5 py-3 border border-transparent rounded-xl shadow-md focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2 focus:ring-offset-primary transition duration-150 text-gray-900" />
+                            <button type="submit" class="w-full sm:w-auto px-6 py-3 border border-transparent text-base font-medium rounded-xl text-primary bg-white hover:bg-gray-100 transition duration-150 transform hover:scale-105 shadow-lg">
+                                Suscribirme
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <div id="message-box" class="mt-4 text-white text-sm opacity-0 transition-opacity duration-300"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Columna 1: Marca -->
+                <div>
+                    <h3 class="text-xl font-extrabold text-primary mb-4">EcoVibra</h3>
+                    <p class="text-gray-400 text-sm">Innovación y sostenibilidad para un futuro mejor.</p>
+                </div>
+                
+                <!-- Columna 2: Enlaces Rápidos -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Empresa</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Acerca de Nosotros</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Carreras</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 3: Soporte -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Soporte</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Términos y Condiciones</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Síguenos -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Síguenos</h4>
+                    <div class="flex space-x-4">
+                        <!-- Iconos de Redes Sociales (Mock SVG) -->
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-150" aria-label="Facebook">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zm-3.5 13.5h-2v7H10v-7H8v-2.5h2V9c0-1.28.66-2 2-2h3v2.5h-3v1.5h3.5L16 13.5z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-150" aria-label="Instagram">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4c0 3.2-2.6 5.8-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2zm-.2 1.5H7.8c2.8 0 5 2.2 5 5s-2.2 5-5 5H7.6c-2.8 0-5-2.2-5-5s2.2-5 5-5zm9.5 0h-3.4c-.3 0-.5.2-.5.5v3.4c0 .3.2.5.5.5h3.4c.3 0 .5-.2.5-.5V4.2c0-.3-.2-.5-.5-.5zM12 9a3 3 0 100 6 3 3 0 000-6z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-150" aria-label="Twitter">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.84.37-1.74.62-2.67.73.96-.58 1.7-1.5 2.05-2.6-.9.53-1.9.92-2.93 1.13-.85-.9-2.07-1.46-3.43-1.46-2.6 0-4.7 2.1-4.7 4.7 0 .37.04.73.12 1.07-3.9-.2-7.35-2.07-9.65-4.9-1 .8-1.56 1.73-1.56 3.78 0 1.2.62 2.3 1.6 2.9-.74 0-1.43-.22-2.05-.55v.06c0 2.27 1.6 4.15 3.73 4.57-.4.1-.82.17-1.26.17-.3 0-.6-.03-.89-.08.59 1.84 2.3 3.17 4.3 3.2-.95.74-2.15 1.18-3.44 1.18-.22 0-.44-.01-.66-.04 1.23.8 2.7 1.25 4.3 1.25 5.16 0 8-4.28 8-8v-.38c.83-.58 1.54-1.3 2.1-2.14-.76.33-1.57.55-2.42.66z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700">
+                <p class="text-center text-sm text-gray-400">&copy; 2025 EcoVibra S.A. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LÓGICA JAVASCRIPT -->
+    <script>
+        // Función para mostrar mensajes temporales al usuario
+        function showMessage(message, duration = 3000) {
+            const msgBox = document.getElementById('message-box');
+            msgBox.textContent = message;
+            msgBox.classList.remove('opacity-0');
+            msgBox.classList.add('opacity-100');
+            
+            setTimeout(() => {
+                msgBox.classList.remove('opacity-100');
+                msgBox.classList.add('opacity-0');
+            }, duration);
+        }
+
+        // Función mock para añadir productos al carrito (simulación)
+        function addToCart(productName) {
+            showMessage(`¡${productName} ha sido añadido a tu carrito (simulado)!`, 2500);
+        }
+
+        // Función para manejar la suscripción al newsletter (simulación)
+        function handleSubscription(event) {
+            event.preventDefault();
+            const emailInput = document.getElementById('email-input');
+            const email = emailInput.value;
+            
+            if (email) {
+                // Simulación de envío de datos
+                console.log(`Email suscrito: ${email}`);
+                showMessage(`¡Gracias por suscribirte con ${email}! Recibirás nuestras novedades.`, 4000);
+                emailInput.value = ''; // Limpiar el input
+            }
+        }
+
+        // Lógica para el menú móvil
+        document.getElementById('menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+            if (isExpanded) {
+                mobileMenu.classList.add('hidden');
+                this.setAttribute('aria-expanded', 'false');
+            } else {
+                mobileMenu.classList.remove('hidden');
+                this.setAttribute('aria-expanded', 'true');
+            }
+        });
+
+        // Ocultar menú móvil al hacer clic en un enlace de navegación
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                const mobileMenu = document.getElementById('mobile-menu');
+                const menuButton = document.getElementById('menu-button');
+                
+                mobileMenu.classList.add('hidden');
+                menuButton.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+    </script>
+</body>
+</html>
